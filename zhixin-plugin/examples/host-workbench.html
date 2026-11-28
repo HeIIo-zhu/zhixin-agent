@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>宿主客服工作台示例 · 集成知心插件</title>
+<!--
+  这是一个**独立的第三方宿主页**，用于证明插件真的可以嵌进别人的工作台：
+    · 它有自己的视觉风格（刻意与知心 Demo 不同），不是知心的页面
+    · 它只通过一行 script + 一个自定义标签接入插件
+    · 插件放在 Shadow DOM 里，这里的 CSS 影响不到插件，插件的 CSS 也影响不到这里
+-->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; background: #F4F5F7; color: #1F2430; font-size: 13px; }
+  header { background: #2C3444; color: #fff; padding: 10px 16px; display: flex; align-items: center; gap: 12px; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  header .muted { opacity: .6; font-size: 11px; }
+  .layout { display: grid; grid-template-columns: 210px 1fr 380px; gap: 12px; padding: 12px; align-items: start; }
+  .panel { background: #fff; border: 1px solid #E3E5EA; border-radius: 8px; overflow: hidden; }
+  .panel h2 { font-size: 12px; margin: 0; padding: 9px 11px; background: #FAFBFC; border-bottom: 1px solid #E3E5EA; color: #5A6272; font-weight: 600; }
+  .list { padding: 8px; }
+  .item { padding: 8px 9px; border-radius: 6px; cursor: pointer; border: 1px solid transparent; margin-bottom: 5px; }
+  .item:hover { background: #F7F8FA; }
+  .item.on { background: #EEF3FF; border-color: #C7D6F5; }
+  .item b { display: block; font-size: 12.5px; }
+  .item span { font-size: 11px; color: #8A93A3; }
+  .chat { height: 430px; overflow-y: auto; padding: 12px; background: #FBFCFD; }
+  .msg { max-width: 78%; margin-bottom: 10px; }
+  .msg .who { font-size: 10.5px; color: #8A93A3; margin-bottom: 3px; }
+  .msg .txt { padding: 8px 11px; border-radius: 10px; background: #fff; border: 1px solid #E3E5EA; white-space: pre-wrap; }
+  .msg.me { margin-left: auto; }
+  .msg.me .txt { background: #2C3444; color: #fff; border-color: #2C3444; }
+  .composer { border-top: 1px solid #E3E5EA; padding: 10px; background: #fff; }
+  .composer textarea { width: 100%; min-height: 58px; padding: 8px 10px; border: 1px solid #D8DCE4; border-radius: 7px; font-family: inherit; font-size: 13px; resize: vertical; }
+  .row { display: flex; gap: 7px; align-items: center; margin-top: 8px; flex-wrap: wrap; }
+  button { font-family: inherit; font-size: 12.5px; padding: 7px 13px; border-radius: 7px; border: 1px solid #D8DCE4; background: #fff; cursor: pointer; }
+  button.primary { background: #2C3444; color: #fff; border-color: #2C3444; }
+  button:hover { filter: brightness(.97); }
+  .hint { font-size: 11px; color: #8A93A3; }
+  .toast { position: fixed; right: 16px; bottom: 16px; background: #2C3444; color: #fff; padding: 10px 14px; border-radius: 8px; font-size: 12px; max-width: 420px; box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+  code { background: #EEF0F4; padding: 1px 5px; border-radius: 4px; font-size: 11.5px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>客服工作台（宿主系统示例）</h1>
+  <span class="muted">这是一个与知心无关的独立页面，仅通过一行 script 接入知心插件</span>
+</header>
+
+<div class="layout">
+  <!-- 宿主自己的会话列表 -->
+  <div class="panel">
+    <h2>我的会话</h2>
+    <div class="list" id="list"></div>
+  </div>
+
+  <!-- 宿主自己的对话区 -->
+  <div class="panel">
+    <h2>对话 · <span id="curName">林晓雅</span></h2>
+    <div class="chat" id="chat"></div>
+    <div class="composer">
+      <textarea id="replyBox" placeholder="客服回复…（点插件「采用」会写到这里）"></textarea>
+      <div class="row">
+        <button class="primary" id="sendAgent">发送回复</button>
+        <button id="fakeCustomer">▶ 模拟收到顾客消息</button>
+        <span class="hint">顾客消息会送入 <code>el.analyze(text)</code> 触发真实分析</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 知心插件：宿主只提供一个插槽 -->
+  <div id="slot">
+    <zhixin-assist
+      id="zx"
+      api-base=""
+      token=""
+      customer-id="C1001"
+      agent-name="李婷"></zhixin-assist>
+  </div>
+</div>
+
+<div id="toast" class="toast" style="display:none"></div>
+
+<script type="module" src="/dist/zhixin-plugin.js"></script>
+<script type="module">
+  /* ---- 宿主页面自身逻辑（演示用，与插件解耦） ---- */
+  const qs = new URLSearchParams(location.search);
+  const API = (qs.get('api') || location.origin).replace(/\/+$/, '');
+  const TOKEN = qs.get('token') || '';
+
+  const zx = document.getElementById('zx');
+  zx.setAttribute('api-base', API);
+  if (TOKEN) zx.setAttribute('token', TOKEN);
+
+  const CUSTOMERS = [
+    { id: 'C1001', name: '林晓雅', seed: '我上周买的面霜用了之后脸上红肿发痒，要退款，再拖我就发小红书曝光了' },
+    { id: 'C1002', name: '王梦洁', seed: '第三次了！这修复面霜还是过敏，我要退款，你们到底行不行' },
+    { id: 'C1003', name: '赵一凡', seed: '我的控油水乳快递三天没更新了，到底什么时候到？再不处理我微博投诉' },
+    { id: 'C1004', name: '陈静怡', seed: '你好，我是干皮敏感肌，想问问你们这款抗老精华适合我吗？' }
+  ];
+  let current = CUSTOMERS[0];
+  const chat = document.getElementById('chat');
+
+  function toast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.style.display = 'block';
+    clearTimeout(toast._t); toast._t = setTimeout(() => t.style.display = 'none', 4200);
+  }
+
+  function bubble(who, text, me) {
+    const d = document.createElement('div');
+    d.className = 'msg' + (me ? ' me' : '');
+    d.innerHTML = '<div class="who"></div><div class="txt"></div>';
+    d.querySelector('.who').textContent = who;
+    d.querySelector('.txt').textContent = text;   // 宿主侧同样使用 textContent，避免 XSS
+    chat.appendChild(d);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  function renderList() {
+    const el = document.getElementById('list');
+    el.innerHTML = '';
+    for (const c of CUSTOMERS) {
+      const d = document.createElement('div');
+      d.className = 'item' + (c.id === current.id ? ' on' : '');
+      d.innerHTML = '<b></b><span></span>';
+      d.querySelector('b').textContent = c.name;
+      d.querySelector('span').textContent = '顾客 ' + c.id;
+      d.onclick = () => switchTo(c);
+      el.appendChild(d);
+    }
+  }
+
+  function switchTo(c) {
+    current = c;
+    document.getElementById('curName').textContent = c.name;
+    chat.innerHTML = '';
+    bubble(c.name, c.seed, false);
+    renderList();
+    // 关键：把会话交给插件
+    zx.setAttribute('session-id', '');
+    zx.setAttribute('customer-id', c.id);
+    zx.refresh().then(() => zx.analyze(c.seed));
+  }
+
+  document.getElementById('fakeCustomer').onclick = () => {
+    const seed = window.prompt('模拟顾客发来的消息：', current.seed);
+    if (!seed) return;
+    bubble(current.name, seed, false);
+    zx.analyze(seed);
+  };
+
+  document.getElementById('sendAgent').onclick = () => {
+    const box = document.getElementById('replyBox');
+    const text = box.value.trim();
+    if (!text) return;
+    bubble('客服 · 李婷', text, true);
+    const sid = zx.getAttribute('session-id');
+    if (sid) {
+      fetch(API + '/api/v1/sessions/' + encodeURIComponent(sid) + '/messages', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', ...(TOKEN ? { Authorization: 'Bearer ' + TOKEN } : {}) },
+        body: JSON.stringify({ role: 'agent', content: text, actor: 'host' })
+      }).catch(() => {});
+    }
+    box.value = '';
+  };
+
+  /* ---- 插件事件契约：插件只给建议，动作由宿主决定 ---- */
+  zx.addEventListener('zhixin:adopt', e => {
+    document.getElementById('replyBox').value = e.detail.text;
+    toast('已把 AI 起草的话术填入回复框 —— 由客服确认后发送');
+  });
+  zx.addEventListener('zhixin:transfer', e => {
+    bubble('系统', '已转接资深客服（会话 ' + e.detail.sessionId + '）', true);
+    toast('已转人工：会话已标记，主管看板会同步收到风险卡片');
+  });
+  zx.addEventListener('zhixin:risk', e => {
+    toast('检测到高预警：' + e.detail.analysis.emotion.label + '，命中 ' + (e.detail.risks || []).map(r => r.type).join('、'));
+  });
+  zx.addEventListener('zhixin:error', e => toast('插件错误：' + e.detail.message));
+  zx.addEventListener('zhixin:ready', () => toast('插件已就绪'));
+
+  renderList();
+  switchTo(current);
+</script>
+</body>
+</html>

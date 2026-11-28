@@ -1,0 +1,38 @@
+# 浏览器与工具产生的临时目录
+.browser-profile/
+.jsx-profile/
+scripts/.cdp-profile*/
+node_modules/
+
+# 本地密钥：.env 只存在于本机，绝不入库（.env.example 是模板，要保留）
+.env
+.env.local
+.env.*.local
+
+# 运行期产物（可重新生成）
+var/*.db-journal
+var/*.db-wal
+var/*.db-shm
+
+# 旧版打包产物（dist/ 下由 pack 生成，不入库）
+dist/*.zip
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
+
+# 一次性诊断脚本产生的浏览器配置（audit-* 带 PID 后缀，故用通配）
+.diag-profile/
+.diag-profile2/
+.diag-profile-*/
+
+# 插件运行期状态（SQLite / 业务流水，运行时自动生成，不入库）
+zhixin-plugin/var/
+
+# 调试截图（tools/shot-views.js 生成）
+var/shots/
+
+# 数据对比临时文件
+var/_*.json

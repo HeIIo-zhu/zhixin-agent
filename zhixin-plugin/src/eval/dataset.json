@@ -1,0 +1,42 @@
+{
+  "name": "zhixin-emotion-intent-risk",
+  "version": "1.0.0",
+  "note": "标注样例集（虚拟数据，由团队自建）。可整体替换为官方评测集：保持字段一致即可。",
+  "labels": {
+    "emotion": ["愤怒","焦虑","失望","委屈","疑惑","不满","催促","无力","平静","信任","满意","喜悦"],
+    "intent": ["查物流","申请退款","肤质咨询","赠品发票","投诉建议","转人工","其他咨询"],
+    "level": ["低","中","高"]
+  },
+  "rows": [
+    { "id": "E01", "text": "面霜用了红肿发痒，要退款", "emotion": "焦虑", "intent": "申请退款", "level": "高" },
+    { "id": "E02", "text": "你们太差劲了，我要投诉到12315", "emotion": "愤怒", "intent": "投诉建议", "level": "高" },
+    { "id": "E03", "text": "已经三天了，什么时候能解决", "emotion": "催促", "intent": "其他咨询", "level": "中" },
+    { "id": "E04", "text": "我的快递到哪了，怎么还没到", "emotion": "催促", "intent": "查物流", "level": "中" },
+    { "id": "E05", "text": "请问这款精华适合干皮吗", "emotion": "疑惑", "intent": "肤质咨询", "level": "低" },
+    { "id": "E06", "text": "谢谢，我知道了", "emotion": "平静", "intent": "其他咨询", "level": "低" },
+    { "id": "E07", "text": "太失望了，东西一点效果没有", "emotion": "失望", "intent": "其他咨询", "level": "中" },
+    { "id": "E08", "text": "凭什么算我的责任，太委屈了", "emotion": "委屈", "intent": "其他咨询", "level": "高" },
+    { "id": "E09", "text": "算了，不想说了", "emotion": "无力", "intent": "其他咨询", "level": "中" },
+    { "id": "E10", "text": "东西很好用，好评", "emotion": "满意", "intent": "其他咨询", "level": "低" },
+    { "id": "E11", "text": "我要开发票，抬头怎么填", "emotion": "疑惑", "intent": "赠品发票", "level": "低" },
+    { "id": "E12", "text": "我担心敏感肌用这款会不会刺激", "emotion": "焦虑", "intent": "肤质咨询", "level": "中" },
+    { "id": "E13", "text": "相信你们家，一直在用", "emotion": "信任", "intent": "其他咨询", "level": "低" },
+    { "id": "E14", "text": "赠品小样临期了，要个说法", "emotion": "不满", "intent": "赠品发票", "level": "中" },
+    { "id": "E15", "text": "这款和上一代有什么区别，适合换吗", "emotion": "疑惑", "intent": "肤质咨询", "level": "低" },
+    { "id": "E16", "text": "我已经催了三次了，还不发货", "emotion": "催促", "intent": "查物流", "level": "中" },
+    { "id": "E17", "text": "再拖着不处理我就发微博曝光", "emotion": "愤怒", "intent": "投诉建议", "level": "高" },
+    { "id": "E18", "text": "气死我了，你们客服到底在干什么", "emotion": "愤怒", "intent": "投诉建议", "level": "高" },
+    { "id": "E19", "text": "东西收到了，包装完好，谢谢", "emotion": "满意", "intent": "其他咨询", "level": "低" },
+    { "id": "E20", "text": "太开心了，比想象的还好用", "emotion": "喜悦", "intent": "其他咨询", "level": "低" },
+    { "id": "E21", "text": "包裹破损了，里面的面霜都漏了", "emotion": "不满", "intent": "申请退款", "level": "中" },
+    { "id": "E22", "text": "第三次了，还是过敏，我要退款", "emotion": "不满", "intent": "申请退款", "level": "高" },
+    { "id": "E23", "text": "我要转人工，机器人没用", "emotion": "不满", "intent": "转人工", "level": "中" },
+    { "id": "E24", "text": "麻烦帮我查一下物流单号", "emotion": "平静", "intent": "查物流", "level": "低" },
+    { "id": "E25", "text": "我买的是油皮用的还是干皮用的", "emotion": "疑惑", "intent": "肤质咨询", "level": "低" },
+    { "id": "E26", "text": "很抱歉打扰，我想问下退货流程", "emotion": "平静", "intent": "申请退款", "level": "低" },
+    { "id": "E27", "text": "每次都说过滤，结果还是老样子，太寒心了", "emotion": "失望", "intent": "投诉建议", "level": "高" },
+    { "id": "E28", "text": "快递停在中转站两天没动了", "emotion": "催促", "intent": "查物流", "level": "中" },
+    { "id": "E29", "text": "无所谓了，你们看着办吧", "emotion": "无力", "intent": "其他咨询", "level": "中" },
+    { "id": "E30", "text": "请问赠品和正装能一起开发票吗", "emotion": "疑惑", "intent": "赠品发票", "level": "低" }
+  ]
+}

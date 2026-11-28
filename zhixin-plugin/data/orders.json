@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "dataset": "知心·数据共情者 虚拟数据集",
+    "description": "结构化订单数据，含物流轨迹，字段对齐赛题材料。所有数值均为虚拟数据。",
+    "note": "虚拟数据集"
+  },
+  "orders": [
+    {
+      "order_id": "O2025091801",
+      "customer_id": "C1001",
+      "product_name": "臻白焕亮面霜 50g",
+      "sku": "SKU-FAC-0081",
+      "batch_no": "B20250812",
+      "amount": 399,
+      "status": "已签收",
+      "channel": "官方旗舰店",
+      "paid_at": "2025-09-18 10:23:00",
+      "delivered_at": "2025-09-21 16:40:00",
+      "logistics": [
+        { "time": "2025-09-20 08:10:00", "node": "已揽收", "detail": "上海青浦转运中心" },
+        { "time": "2025-09-21 09:30:00", "node": "运输中", "detail": "到达杭州分拨中心" },
+        { "time": "2025-09-21 16:40:00", "node": "已签收", "detail": "本人签收" }
+      ]
+    },
+    {
+      "order_id": "O2025092201",
+      "customer_id": "C1002",
+      "product_name": "玻尿酸补水面膜 30片",
+      "sku": "SKU-MSK-0211",
+      "batch_no": "B20250730",
+      "amount": 129,
+      "status": "已签收",
+      "channel": "官方旗舰店",
+      "paid_at": "2025-09-22 20:10:00",
+      "delivered_at": "2025-09-25 11:00:00",
+      "logistics": [
+        { "time": "2025-09-24 09:00:00", "node": "已揽收", "detail": "上海青浦转运中心" },
+        { "time": "2025-09-25 11:00:00", "node": "已签收", "detail": "快递柜代收" }
+      ]
+    },
+    {
+      "order_id": "O2025100201",
+      "customer_id": "C1002",
+      "product_name": "烟酰胺精华液 30ml",
+      "sku": "SKU-SRM-0115",
+      "batch_no": "B20250901",
+      "amount": 259,
+      "status": "已签收",
+      "channel": "官方旗舰店",
+      "paid_at": "2025-10-02 13:45:00",
+      "delivered_at": "2025-10-05 17:20:00",
+      "logistics": [
+        { "time": "2025-10-04 10:00:00", "node": "已揽收", "detail": "上海青浦转运中心" },
+        { "time": "2025-10-05 17:20:00", "node": "已签收", "detail": "前台代收" }
+      ]
+    },
+    {
+      "order_id": "O2025100801",
+      "customer_id": "C1002",
+      "product_name": "修复面霜 50g",
+      "sku": "SKU-FAC-0102",
+      "batch_no": "B20250920",
+      "amount": 299,
+      "status": "已签收",
+      "channel": "官方旗舰店",
+      "paid_at": "2025-10-08 09:15:00",
+      "delivered_at": "2025-10-10 15:30:00",
+      "logistics": [
+        { "time": "2025-10-09 08:30:00", "node": "已揽收", "detail": "上海青浦转运中心" },
+        { "time": "2025-10-10 15:30:00", "node": "已签收", "detail": "本人签收" }
+      ]
+    },
+    {
+      "order_id": "O2025101001",
+      "customer_id": "C1003",
+      "product_name": "控油水乳套装",
+      "sku": "SKU-SET-0033",
+      "batch_no": "B20250915",
+      "amount": 459,
+      "status": "运输中",
+      "channel": "官方旗舰店",
+      "paid_at": "2025-10-10 22:05:00",
+      "delivered_at": null,
+      "logistics": [
+        { "time": "2025-10-11 07:40:00", "node": "已揽收", "detail": "上海青浦转运中心" },
+        { "time": "2025-10-11 20:15:00", "node": "运输中", "detail": "到达杭州分拨中心" },
+        { "time": "2025-10-12 08:00:00", "node": "运输中", "detail": "运往下一站（已停滞）" }
+      ]
+    },
+    {
+      "order_id": "O2025101101",
+      "customer_id": "C1004",
+      "product_name": "抗老紧致精华 30ml",
+      "sku": "SKU-SRM-0142",
+      "batch_no": "B20250928",
+      "amount": 599,
+      "status": "已签收",
+      "channel": "官方旗舰店",
+      "paid_at": "2025-10-11 11:20:00",
+      "delivered_at": "2025-10-13 10:10:00",
+      "logistics": [
+        { "time": "2025-10-12 09:00:00", "node": "已揽收", "detail": "上海青浦转运中心" },
+        { "time": "2025-10-13 10:10:00", "node": "已签收", "detail": "本人签收" }
+      ]
+    },
+    {
+      "order_id": "O2025101201",
+      "customer_id": "C1005",
+      "product_name": "肌底修护礼盒（含赠品小样×3）",
+      "sku": "SKU-BOX-0066",
+      "batch_no": "B20251001",
+      "amount": 499,
+      "status": "已签收",
+      "channel": "官方旗舰店",
+      "paid_at": "2025-10-12 14:30:00",
+      "delivered_at": "2025-10-14 12:00:00",
+      "logistics": [
+        { "time": "2025-10-13 08:20:00", "node": "已揽收", "detail": "上海青浦转运中心" },
+        { "time": "2025-10-14 12:00:00", "node": "已签收", "detail": "本人签收" }
+      ]
+    }
+  ]
+}

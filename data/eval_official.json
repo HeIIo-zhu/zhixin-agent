@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "dataset": "赛题官方提供材料",
+    "note": "虚构 MOCK 数据（官方声明）",
+    "source": "数据来源：赛题官方提供材料《赛题 1：数据共情者-业务数据.xlsx》（AI 生成虚构 MOCK 数据）",
+    "description": "从官方语料分层抽样，用于意图识别评测（金标由 scene_minor 决定，非人工标注）"
+  },
+  "items": [
+    {
+      "id": "E01",
+      "text": "你好，我用了面膜以后全脸发红，还起了小疹子，有点痒，怎么回事啊捏",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "不良反应/泛红刺痒",
+      "session_id": "S00010"
+    },
+    {
+      "id": "E02",
+      "text": "在吗？急！昨晚用了面膜，今早额头又红又痒，是不是过敏了",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "不良反应/泛红刺痒",
+      "session_id": "S00058"
+    },
+    {
+      "id": "E03",
+      "text": "在吗？急！昨晚用了洁面乳，今早额头又红又痒，是不是过敏了！",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "不良反应/泛红刺痒",
+      "session_id": "S00079"
+    },
+    {
+      "id": "E04",
+      "text": "你好，我用了精华以后全脸发红，还起了小疹子，有点痒，怎么回事啊，麻烦了",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "不良反应/泛红刺痒",
+      "session_id": "S00082"
+    },
+    {
+      "id": "E05",
+      "text": "你好，这个眼霜是不是致痘啊？我用了几天下巴爆痘了捏",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "不良反应/闷痘爆痘",
+      "session_id": "S00070"
+    },
+    {
+      "id": "E06",
+      "text": "用你们家面霜一周，下巴和下巴闷了好多小痘痘，以前从来不长的！",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "不良反应/闷痘爆痘",
+      "session_id": "S00089"
+    },
+    {
+      "id": "E07",
+      "text": "你好，这个眼霜是不是致痘啊？我用了几天下巴爆痘了...",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "不良反应/闷痘爆痘",
+      "session_id": "S00098"
+    },
+    {
+      "id": "E08",
+      "text": "在吗，我的快递YT7694992980510卡在昆明市三四天了一动不动，是不是丢了？？",
+      "gold_intent": "查物流",
+      "gold_intent_key": "track",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "物流异常/停滞",
+      "session_id": "S00044"
+    },
+    {
+      "id": "E09",
+      "text": "你好，订单6920958371179868642物流3天没更新了，一直都显示在杭州市，啥情况捏",
+      "gold_intent": "查物流",
+      "gold_intent_key": "track",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "物流异常/停滞",
+      "session_id": "S00063"
+    },
+    {
+      "id": "E10",
+      "text": "在吗，我的快递463448078642852卡在武汉市三四天了一动不动，是不是丢了？？...",
+      "gold_intent": "查物流",
+      "gold_intent_key": "track",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "物流异常/停滞",
+      "session_id": "S00093"
+    },
+    {
+      "id": "E11",
+      "text": "在吗，我的快递YT7694992980510卡在昆明市三四天了一动不动，是不是丢了？？",
+      "gold_intent": "查物流",
+      "gold_intent_key": "track",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "物流异常/丢件",
+      "session_id": "S00044"
+    },
+    {
+      "id": "E12",
+      "text": "你好，订单6920958371179868642物流3天没更新了，一直都显示在杭州市，啥情况捏",
+      "gold_intent": "查物流",
+      "gold_intent_key": "track",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "物流异常/丢件",
+      "session_id": "S00063"
+    },
+    {
+      "id": "E13",
+      "text": "在吗，我的快递463448078642852卡在武汉市三四天了一动不动，是不是丢了？？...",
+      "gold_intent": "查物流",
+      "gold_intent_key": "track",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "物流异常/丢件",
+      "session_id": "S00093"
+    },
+    {
+      "id": "E14",
+      "text": "你们也太过分了，我买完一周就降40块，不给补差价我就退货重拍，运费你们自己想哦",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "退款打款/价保",
+      "session_id": "S00053"
+    },
+    {
+      "id": "E15",
+      "text": "你们也太过分了，我买完一周就降40块，不给补差价我就退货重拍，运费你们自己想...",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "退款打款/价保",
+      "session_id": "S00055"
+    },
+    {
+      "id": "E16",
+      "text": "你们也太过分了，我买完一周就降100块，不给补差价我就退货重拍，运费你们自己想",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "退款打款/价保",
+      "session_id": "S00071"
+    },
+    {
+      "id": "E17",
+      "text": "你们也太过分了，我买完一周就降60块，不给补差价我就退货重拍，运费你们自己想，急",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "退款打款/价保",
+      "session_id": "S00085"
+    },
+    {
+      "id": "E18",
+      "text": "在吗，这个洗发水能七天无理由退吗？没开封呢",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "售后退货/七天无理由",
+      "session_id": "S00026"
+    },
+    {
+      "id": "E19",
+      "text": "在吗，这个面霜能七天无理由退吗？没开封！",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "售后退货/七天无理由",
+      "session_id": "S00161"
+    },
+    {
+      "id": "E20",
+      "text": "你好，订单6920909586380927697我想退货，还没拆封，就是不想要了",
+      "gold_intent": "申请退款",
+      "gold_intent_key": "refund",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "售后退货/七天无理由",
+      "session_id": "S00162"
+    },
+    {
+      "id": "E21",
+      "text": "在吗，下单时页面写赠测试修护精华小样5ml，包裹里没有，是漏发了吗",
+      "gold_intent": "赠品发票",
+      "gold_intent_key": "invoice",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/漏发赠品",
+      "session_id": "S00007"
+    },
+    {
+      "id": "E22",
+      "text": "在吗，下单时页面写赠测试修护精华小样5ml，包裹里没有，是漏发了吗",
+      "gold_intent": "赠品发票",
+      "gold_intent_key": "invoice",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/漏发赠品",
+      "session_id": "S00020"
+    },
+    {
+      "id": "E23",
+      "text": "在吗，下单时页面写赠测试发膜体验装30ml，包裹里没有，是漏发了吗",
+      "gold_intent": "赠品发票",
+      "gold_intent_key": "invoice",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/漏发赠品",
+      "session_id": "S00027"
+    },
+    {
+      "id": "E24",
+      "text": "你好，我收到货了，但是说好的赠品测试修护精华小样5ml呢？没看到啊",
+      "gold_intent": "赠品发票",
+      "gold_intent_key": "invoice",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/漏发赠品",
+      "session_id": "S00035"
+    },
+    {
+      "id": "E25",
+      "text": "你好，我收到货了，但是说好的赠品测试积雪草修护霜小样10ml呢？没看到啊啊",
+      "gold_intent": "赠品发票",
+      "gold_intent_key": "invoice",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/漏发赠品",
+      "session_id": "S00037"
+    },
+    {
+      "id": "E26",
+      "text": "在吗，下单时页面写赠测试舒缓面霜中样15ml，包裹里没有，是漏发了吗，谢谢",
+      "gold_intent": "赠品发票",
+      "gold_intent_key": "invoice",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/漏发赠品",
+      "session_id": "S00074"
+    },
+    {
+      "id": "E27",
+      "text": "在吗，下单时页面写赠测试卸妆棉便携装20片，包裹里没，是漏发了吗呢",
+      "gold_intent": "赠品发票",
+      "gold_intent_key": "invoice",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/漏发赠品",
+      "session_id": "S00090"
+    },
+    {
+      "id": "E28",
+      "text": "开什么玩笑，我买的#01赤茶红，发来个#05枫叶红，色差也太大了，这我没法用",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/错发色号",
+      "session_id": "S00004"
+    },
+    {
+      "id": "E29",
+      "text": "开啥玩笑，我买的#05枫叶红，发来个#01赤茶红，色差也太大了，这我没法用...",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/错发色号",
+      "session_id": "S00018"
+    },
+    {
+      "id": "E30",
+      "text": "开什么玩笑，我买的#05枫叶红，发来个#01赤茶红，色差也太大了，这我没法用",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/错发色号",
+      "session_id": "S00031"
+    },
+    {
+      "id": "E31",
+      "text": "你好，我拍的是#01赤茶红，收到咋是#05枫叶红？？帮我看看订单6920907092800867709呢",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/错发色号",
+      "session_id": "S00039"
+    },
+    {
+      "id": "E32",
+      "text": "开啥玩笑，我买的#05枫叶红，发来个#01赤茶红，色差也太大了，这我没法用",
+      "gold_intent": "投诉建议",
+      "gold_intent_key": "complaint",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "补发换货/错发色号",
+      "session_id": "S00054"
+    },
+    {
+      "id": "E33",
+      "text": "这个洁面泡沫里面有酒精和香精吗？我是敏感肌",
+      "gold_intent": "肤质咨询",
+      "gold_intent_key": "consult",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "产品咨询/肤质",
+      "session_id": "S00022"
+    },
+    {
+      "id": "E34",
+      "text": "想问下喷雾敏感肌能用吗？我皮肤屏障有点受损",
+      "gold_intent": "肤质咨询",
+      "gold_intent_key": "consult",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "产品咨询/肤质",
+      "session_id": "S00073"
+    },
+    {
+      "id": "E35",
+      "text": "想问下卸妆水敏感肌能用吗？我皮肤屏障有点受损",
+      "gold_intent": "肤质咨询",
+      "gold_intent_key": "consult",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "产品咨询/肤质",
+      "session_id": "S00083"
+    },
+    {
+      "id": "E36",
+      "text": "唉，有优惠券吗，购物车加到259了还差多少能用券",
+      "gold_intent": "其他咨询",
+      "gold_intent_key": "other",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "产品咨询/优惠",
+      "session_id": "S00013"
+    },
+    {
+      "id": "E37",
+      "text": "618有什么活动呀，现在买划算还是等大促，麻烦了",
+      "gold_intent": "其他咨询",
+      "gold_intent_key": "other",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "产品咨询/优惠",
+      "session_id": "S00025"
+    },
+    {
+      "id": "E38",
+      "text": "hi 在吗，谢谢",
+      "gold_intent": "其他咨询",
+      "gold_intent_key": "other",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "产品咨询/优惠",
+      "session_id": "S00086"
+    },
+    {
+      "id": "E39",
+      "text": "亲，有优惠券吗，购物车加到69了还差多少能用券",
+      "gold_intent": "其他咨询",
+      "gold_intent_key": "other",
+      "source": "官方赛题语料 · 会话首条买家消息",
+      "scene": "产品咨询/优惠",
+      "session_id": "S00091"
+    }
+  ]
+}

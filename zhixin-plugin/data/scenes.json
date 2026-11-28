@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "dataset": "知心·数据共情者 虚拟数据集",
+    "description": "演示场景配置：一键切换顾客 + 种子消息 + 预期风险类型，用于现场演示。所有数值均为虚拟数据。",
+    "note": "虚拟数据集"
+  },
+  "scenes": [
+    {
+      "scene_id": "SC1",
+      "name": "敏感肌过敏退款 + 小红书曝光",
+      "customer_id": "C1001",
+      "order_id": "O2025091801",
+      "seed_message": "我上周买的面霜用了之后脸上红肿发痒，要退款，再拖我就发小红书曝光了",
+      "expect_intent": "申请退款",
+      "expect_risk": ["情绪升级", "舆情投诉"],
+      "demo_highlight": "高危情绪 + 舆情风险，触发转人工与看板预警"
+    },
+    {
+      "scene_id": "SC2",
+      "name": "重复退款",
+      "customer_id": "C1002",
+      "order_id": "O2025100801",
+      "seed_message": "第三次了！这修复面霜还是过敏，我要退款，你们到底行不行",
+      "expect_intent": "申请退款",
+      "expect_risk": ["重复退款", "情绪升级"],
+      "demo_highlight": "多源工单识别重复退款，客服端提示历史退款轨迹"
+    },
+    {
+      "scene_id": "SC3",
+      "name": "物流催办 + 微博投诉",
+      "customer_id": "C1003",
+      "order_id": "O2025101001",
+      "seed_message": "我的控油水乳快递三天没更新了，到底什么时候到？再不处理我微博投诉",
+      "expect_intent": "查物流",
+      "expect_risk": ["舆情投诉", "情绪升级"],
+      "demo_highlight": "意图路由至物流查询工具 + 舆情预警"
+    },
+    {
+      "scene_id": "SC4",
+      "name": "平静咨询",
+      "customer_id": "C1004",
+      "order_id": "O2025101101",
+      "seed_message": "你好，我是干皮敏感肌，想问问你们这款抗老精华适合我吗？",
+      "expect_intent": "肤质咨询",
+      "expect_risk": [],
+      "demo_highlight": "低风险，知识检索 + 肤质建议，无预警"
+    },
+    {
+      "scene_id": "SC5",
+      "name": "赠品差评",
+      "customer_id": "C1005",
+      "order_id": "O2025101201",
+      "seed_message": "买礼盒送的赠品小样居然临期了，太让人失望，我要个说法",
+      "expect_intent": "赠品发票",
+      "expect_risk": ["情绪升级"],
+      "demo_highlight": "赠品问题路由至工单创建 + 补偿建议"
+    }
+  ]
+}

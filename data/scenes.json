@@ -1,0 +1,314 @@
+{
+ "meta": {
+  "dataset": "赛题官方提供材料",
+  "note": "虚构 MOCK 数据（官方声明）",
+  "source": "数据来源：赛题官方提供材料《赛题 1：数据共情者-业务数据.xlsx》（AI 生成虚构 MOCK 数据）",
+  "description": "演示场景全部取自官方真实会话，非自拟",
+  "demo_script_note": "demo_script：一键演示时该场景回放的真实语料轮次（逐字取自 chat_logs.json）；vision 字段表示该轮同时触发多模态证据；demo_note 为演示动线说明。"
+ },
+ "scenes": [
+  {
+   "scene_id": "SC1",
+   "name": "不良反应 · 泛红刺痒",
+   "session_id": "S00010",
+   "customer_id": "C1014",
+   "customer_name": "喵e**",
+   "order_id": "6920932618149621705",
+   "ticket_ids": [
+    "BLFY49330652"
+   ],
+   "scene_major": "不良反应",
+   "scene_minor": "泛红刺痒",
+   "seed_message": "你好，我用了面膜以后全脸发红，还起了小疹子，有点痒，怎么回事啊捏",
+   "expect_intent": "申请退款",
+   "expect_risk": [
+    "情绪升级"
+   ],
+   "demo_highlight": "来自赛题官方语料（不良反应 / 泛红刺痒），1 条工单可跨源关联",
+   "source": "官方赛题数据",
+   "demo_script": [
+    {
+     "role": "customer",
+     "text": "你好，我用了面膜以后全脸发红，还起了小疹子，有点痒，怎么回事啊捏",
+     "seq": 1,
+     "vision": "skin"
+    },
+    {
+     "role": "customer",
+     "text": "大概用了3小时后开始红的",
+     "seq": 3
+    },
+    {
+     "role": "customer",
+     "text": "30，混敏皮，就新用了你家这个，急",
+     "seq": 5
+    },
+    {
+     "role": "customer",
+     "text": "那这个产品还能继续用吗？",
+     "seq": 7
+    }
+   ],
+   "demo_note": "不良反应多轮追问：先恐慌 → 给使用时长 → 交代肤质年龄 → 追问能否续用；引擎全程识别「不良反应 + 情绪升级」，首轮配皮肤状态照。",
+   "demo_turns": 4,
+   "demo_vision": "skin"
+  },
+  {
+   "scene_id": "SC2",
+   "name": "空包裹仅退款 · 风控核实",
+   "session_id": "S00059",
+   "customer_id": "C1020",
+   "customer_name": "魏h**",
+   "order_id": "6920621990731110707",
+   "ticket_ids": [
+    "KOC7263722"
+   ],
+   "scene_major": "售后退货",
+   "scene_minor": "仅退款疑似异常",
+   "seed_message": "你们发的什么玩意儿，箱子打开里面是空的！我要仅退款，不退货啊，货都没退什么退",
+   "expect_intent": "申请退款",
+   "expect_risk": [
+    "情绪升级"
+   ],
+   "demo_highlight": "来自赛题官方语料（售后退货 / 仅退款疑似异常），1 条工单可跨源关联",
+   "source": "官方赛题数据",
+   "demo_script": [
+    {
+     "role": "customer",
+     "text": "你们发的什么玩意儿，箱子打开里面是空的！我要仅退款，不退货啊，货都没退什么退",
+     "seq": 1,
+     "vision": "chat"
+    },
+    {
+     "role": "customer",
+     "text": "拍什么拍，我说空的就是空的，你是不信我？赶紧退款",
+     "seq": 3
+    },
+    {
+     "role": "customer",
+     "text": "搞这么复杂，那算了，我平台申请仅退款，你们等着！",
+     "seq": 5
+    },
+    {
+     "role": "customer",
+     "text": "哼，等着瞧",
+     "seq": 7
+    }
+   ],
+   "demo_note": "空包裹仅退款质疑：顾客从激烈质问 → 拒绝提供照片 → 威胁平台介入 → 放狠话；引擎识别「仅退款异常 + 情绪升级」，首轮配聊天截图作为历史进线证据。",
+   "demo_turns": 4,
+   "demo_vision": "chat"
+  },
+  {
+   "scene_id": "SC3",
+   "name": "物流停滞疑似丢件",
+   "session_id": "S00044",
+   "customer_id": "C1038",
+   "customer_name": "me**",
+   "order_id": "6920550052814663911",
+   "ticket_ids": [
+    "WL631432408"
+   ],
+   "scene_major": "物流异常",
+   "scene_minor": "物流停滞疑似丢件",
+   "seed_message": "在吗，我的快递YT7694992980510卡在昆明市三四天了一动不动，是不是丢了？？",
+   "expect_intent": "查物流",
+   "expect_risk": [
+    "情绪升级"
+   ],
+   "demo_highlight": "来自赛题官方语料（物流异常 / 物流停滞疑似丢件），1 条工单可跨源关联",
+   "source": "官方赛题数据",
+   "demo_script": [
+    {
+     "role": "customer",
+     "text": "在吗，我的快递YT7694992980510卡在昆明市三四天了一动不动，是不是丢了？？",
+     "seq": 1,
+     "vision": "chat"
+    },
+    {
+     "role": "customer",
+     "text": "等你们核实又要好几天，我这是着急用的！",
+     "seq": 4
+    },
+    {
+     "role": "customer",
+     "text": "那行，你们抓紧，最晚后天必须给我说法",
+     "seq": 6
+    },
+    {
+     "role": "customer",
+     "text": "行，等你们消息，麻烦了",
+     "seq": 8
+    }
+   ],
+   "demo_note": "物流停滞疑似丢件：顾客报快递单号停滞三四天 → 嫌核实太久 → 要明确时限 → 接受等待；引擎识别「物流异常 + 情绪升级」，首轮配聊天截图。",
+   "demo_turns": 4,
+   "demo_vision": "chat"
+  },
+  {
+   "scene_id": "SC4",
+   "name": "价保补差 · 大促降价",
+   "session_id": "S00055",
+   "customer_id": "C1004",
+   "customer_name": "韩**",
+   "order_id": "6920036676846030516",
+   "ticket_ids": [
+    "HV8934839806"
+   ],
+   "scene_major": "退款打款",
+   "scene_minor": "大促价保补差",
+   "seed_message": "你们也太过分了，我买完一周就降40块，不给补差价我就退货重拍，运费你们自己想...",
+   "expect_intent": "投诉建议",
+   "expect_risk": [
+    "情绪升级"
+   ],
+   "demo_highlight": "来自赛题官方语料（退款打款 / 大促价保补差），1 条工单可跨源关联",
+   "source": "官方赛题数据",
+   "demo_script": [
+    {
+     "role": "customer",
+     "text": "你们也太过分了，我买完一周就降40块，不给补差价我就退货重拍，运费你们自己想...",
+     "seq": 1,
+     "vision": "chat"
+    },
+    {
+     "role": "customer",
+     "text": "哦？那还行，怎么补?",
+     "seq": 3
+    },
+    {
+     "role": "customer",
+     "text": "发你了，几天到？？",
+     "seq": 5
+    },
+    {
+     "role": "customer",
+     "text": "行，到了我就不来烦你了哈哈",
+     "seq": 7
+    }
+   ],
+   "demo_note": "大促价保补差：顾客以退货重拍施压 → 确认补差方式 → 追问到账时间 → 情绪回落；引擎识别「价保补差 + 情绪升级」，首轮配聊天截图。",
+   "demo_turns": 4,
+   "demo_vision": "chat"
+  },
+  {
+   "scene_id": "SC5",
+   "name": "漏发赠品 · 权益补发",
+   "session_id": "S00020",
+   "customer_id": "C1037",
+   "customer_name": "张a**",
+   "order_id": "6920701895536536178",
+   "ticket_ids": [
+    "BH689247868745"
+   ],
+   "scene_major": "补发换货",
+   "scene_minor": "漏发赠品",
+   "seed_message": "在吗，下单时页面写赠测试修护精华小样5ml，包裹里没有，是漏发了吗",
+   "expect_intent": "赠品发票",
+   "expect_risk": [
+    "重复进线"
+   ],
+   "demo_highlight": "来自赛题官方语料（补发换货 / 漏发赠品），1 条工单可跨源关联",
+   "source": "官方赛题数据",
+   "demo_script": [
+    {
+     "role": "customer",
+     "text": "在吗，下单时页面写赠测试修护精华小样5ml，包裹里没有，是漏发了吗",
+     "seq": 1,
+     "vision": "batch"
+    },
+    {
+     "role": "customer",
+     "text": "就是冲着赠品买的，可别再漏了啊",
+     "seq": 4
+    },
+    {
+     "role": "customer",
+     "text": "好的，麻烦啦！",
+     "seq": 6
+    }
+   ],
+   "demo_note": "漏发赠品补发：顾客核对赠品是否漏发 → 强调「冲着赠品买的」→ 接受补发；引擎识别「补发权益 + 重复进线」，首轮配商品批次图核对赠品 SKU。",
+   "demo_turns": 3,
+   "demo_vision": "batch"
+  },
+  {
+   "scene_id": "SC6",
+   "name": "成分与肤质咨询",
+   "session_id": "S00002",
+   "customer_id": "C1094",
+   "customer_name": "冯h**",
+   "order_id": "",
+   "ticket_ids": [],
+   "scene_major": "产品咨询",
+   "scene_minor": "套装搭配推荐",
+   "seed_message": "送人的，想买个套装，你们家哪套比较能打",
+   "expect_intent": "肤质咨询",
+   "expect_risk": [],
+   "demo_highlight": "来自赛题官方语料（产品咨询 / 套装搭配推荐），0 条工单可跨源关联",
+   "source": "官方赛题数据",
+   "demo_script": [
+    {
+     "role": "customer",
+     "text": "送人的，想买个套装，你们家哪套比较能打",
+     "seq": 3
+    },
+    {
+     "role": "customer",
+     "text": "套装赠品是啥哦",
+     "seq": 5
+    },
+    {
+     "role": "customer",
+     "text": "能，谢谢推荐",
+     "seq": 7
+    }
+   ],
+   "demo_note": "纯咨询场景（无多模态）：套装推荐 → 追问赠品 → 认可推荐；引擎识别「肤质咨询」，全程无风险预警。开场刻意从有信息量的那句开始 —— 若以「在吗？啊」这类寒暄开场，引擎会正确判为「其他咨询」，与场景面板标注的预期意图不一致，容易被误读成识别错误。",
+   "demo_turns": 3,
+   "demo_vision": null
+  },
+  {
+   "scene_id": "SC7",
+   "name": "包裹破损 · 碎瓶渗漏",
+   "session_id": "S00011",
+   "customer_id": "C1035",
+   "customer_name": "熊g**",
+   "order_id": "6920654901868624795",
+   "ticket_ids": [
+    "WL101842381"
+   ],
+   "scene_major": "物流异常",
+   "scene_minor": "包裹破损",
+   "seed_message": "唉，无语了，刚拆的包裹，面霜瓶子直接碎了，玻璃渣混着精华洒得到处都是！哦",
+   "expect_intent": "投诉建议",
+   "expect_risk": [
+    "情绪升级"
+   ],
+   "demo_highlight": "来自赛题官方语料（物流异常 / 包裹破损），1 条工单可跨源关联",
+   "source": "官方赛题数据",
+   "demo_script": [
+    {
+     "role": "customer",
+     "text": "唉，无语了，刚拆的包裹，面霜瓶子直接碎了，玻璃渣混着精华洒得到处都是！哦",
+     "seq": 1
+    },
+    {
+     "role": "customer",
+     "text": "唉，照片发你了，你看看这惨状",
+     "seq": 3,
+     "vision": "damage"
+    },
+    {
+     "role": "customer",
+     "text": "那还行……什么时候能发？",
+     "seq": 5
+    }
+   ],
+   "demo_note": "包裹破损碎瓶：顾客描述碎瓶渗漏 → 补发破损照 → 追问发货时效；引擎识别「运输破损 + 情绪升级」，破损照挂在「照片发你了」那一轮。",
+   "demo_turns": 3,
+   "demo_vision": "damage",
+   "vision_kind": "damage"
+  }
+ ]
+}

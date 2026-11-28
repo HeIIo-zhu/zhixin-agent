@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "dataset": "知心·数据共情者 虚拟数据集",
+    "version": "1.0",
+    "description": "美妆电商场景顾客画像，字段对齐赛题提供材料（消费者画像/标签体系）。所有数值均为虚拟数据。",
+    "note": "虚拟数据集"
+  },
+  "customers": [
+    {
+      "customer_id": "C1001",
+      "name": "林晓雅",
+      "phone": "138****1234",
+      "level": "VIP",
+      "skin_type": "敏感肌",
+      "tags": ["高复购", "易过敏", "小红书KOC"],
+      "registered_at": "2024-03-12",
+      "total_orders": 23,
+      "total_amount": 8600,
+      "history_summary": "过去6个月以护肤类目为主，曾2次因过敏申请售后；活跃于小红书，有内容传播能力。"
+    },
+    {
+      "customer_id": "C1002",
+      "name": "王梦洁",
+      "phone": "159****5678",
+      "level": "普通会员",
+      "skin_type": "混合肌",
+      "tags": ["价格敏感", "频繁退款"],
+      "registered_at": "2024-11-02",
+      "total_orders": 12,
+      "total_amount": 2100,
+      "history_summary": "近90天累计3次退款，多为过敏/效果不符；退款频次已触发风控关注。"
+    },
+    {
+      "customer_id": "C1003",
+      "name": "赵一凡",
+      "phone": "186****9012",
+      "level": "白银会员",
+      "skin_type": "油皮",
+      "tags": ["时间敏感", "微博活跃"],
+      "registered_at": "2025-02-20",
+      "total_orders": 7,
+      "total_amount": 3400,
+      "history_summary": "曾因物流问题在微博投诉1次；对时效要求高，情绪易被物流延误激化。"
+    },
+    {
+      "customer_id": "C1004",
+      "name": "陈静怡",
+      "phone": "137****3456",
+      "level": "新客",
+      "skin_type": "干皮敏感肌",
+      "tags": ["护肤新手", "咨询型"],
+      "registered_at": "2025-09-01",
+      "total_orders": 2,
+      "total_amount": 599,
+      "history_summary": "首次咨询抗老精华，以肤质/成分咨询为主，暂无售后记录。"
+    },
+    {
+      "customer_id": "C1005",
+      "name": "周雨桐",
+      "phone": "150****7890",
+      "level": "普通会员",
+      "skin_type": "中性肌",
+      "tags": ["赠品敏感", "差评倾向"],
+      "registered_at": "2025-05-18",
+      "total_orders": 5,
+      "total_amount": 1800,
+      "history_summary": "对赠品临期较敏感，曾因赠品问题留中评；有差评表达倾向。"
+    }
+  ]
+}

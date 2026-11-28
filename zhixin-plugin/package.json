@@ -1,0 +1,23 @@
+{
+  "name": "zhixin-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "知心 · 客服智能接待辅助插件 —— 可嵌入任意客服工作台的真实插件（零运行时依赖）",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server/index.js",
+    "dev": "node --watch src/server/index.js",
+    "build": "node scripts/build.mjs",
+    "test": "node tests/run.js",
+    "test:browser": "node tests/browser-embed.mjs",
+    "probe": "node scripts/probe-llm.mjs",
+    "verify:llm": "node scripts/verify-llm-e2e.mjs",
+    "eval": "node scripts/eval.mjs",
+    "diagnose": "node scripts/diagnose-emotion.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

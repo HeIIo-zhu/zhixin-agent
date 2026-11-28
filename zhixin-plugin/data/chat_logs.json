@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "dataset": "知心·数据共情者 虚拟数据集",
+    "description": "历史聊天话料（含细粒度情绪与三级预警标注），字段对齐赛题材料。所有数值均为虚拟数据。",
+    "note": "虚拟数据集"
+  },
+  "sessions": [
+    {
+      "session_id": "S2025092501",
+      "customer_id": "C1001",
+      "started_at": "2025-09-25 09:10:00",
+      "messages": [
+        { "time": "09:10:05", "role": "customer", "content": "你好，我上周买的面霜用了之后脸上红肿发痒", "emotion": "焦虑", "level": "中" },
+        { "time": "09:10:30", "role": "agent", "content": "很抱歉给您带来困扰，请问方便提供一下使用后的照片吗？", "emotion": "平静", "level": "低" },
+        { "time": "09:11:10", "role": "customer", "content": "已经三天了还没好，你们到底负不负责", "emotion": "愤怒", "level": "高" }
+      ]
+    },
+    {
+      "session_id": "S2025100901",
+      "customer_id": "C1002",
+      "started_at": "2025-10-09 08:55:00",
+      "messages": [
+        { "time": "08:55:20", "role": "customer", "content": "又过敏了，第三次了，我要退款", "emotion": "失望", "level": "中" },
+        { "time": "08:56:00", "role": "agent", "content": "抱歉给您带来反复困扰，我这边为您优先处理退款", "emotion": "平静", "level": "低" },
+        { "time": "08:56:40", "role": "customer", "content": "每次都说处理，结果还是过敏，太让人失望了", "emotion": "委屈", "level": "高" }
+      ]
+    },
+    {
+      "session_id": "S2025101201",
+      "customer_id": "C1003",
+      "started_at": "2025-10-12 08:20:00",
+      "messages": [
+        { "time": "08:20:10", "role": "customer", "content": "我的快递三天没动了，什么时候到？", "emotion": "催促", "level": "中" },
+        { "time": "08:21:00", "role": "agent", "content": "我帮您查询一下物流节点，请稍等", "emotion": "平静", "level": "低" }
+      ]
+    }
+  ]
+}

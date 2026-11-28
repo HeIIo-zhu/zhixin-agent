@@ -1,0 +1,2397 @@
+{
+  "meta": {
+    "dataset": "赛题官方提供材料",
+    "note": "虚构 MOCK 数据（官方声明）",
+    "source": "数据来源：赛题官方提供材料《赛题 1：数据共情者-业务数据.xlsx》（AI 生成虚构 MOCK 数据）",
+    "description": "按买家昵称从订单与工单聚合出的顾客画像"
+  },
+  "customers": [
+    {
+      "customer_id": "C1001",
+      "name": "郭a**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "多次退款"
+      ],
+      "registered_at": "2026-04-14",
+      "last_contact_at": "2026-05-19",
+      "total_orders": 2,
+      "total_amount": 377.0,
+      "refund_count": 2,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "2 笔订单 / 累计 377 元；2 次退款/打款工单；2 个会话",
+      "buyer_nickname": "郭a**"
+    },
+    {
+      "customer_id": "C1002",
+      "name": "雷**",
+      "phone": "",
+      "level": "黄金会员",
+      "skin_type": "未登记",
+      "tags": [
+        "多次退款"
+      ],
+      "registered_at": "2026-04-15",
+      "last_contact_at": "2026-05-11",
+      "total_orders": 2,
+      "total_amount": 1696.0,
+      "refund_count": 2,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "售后退货",
+        "线下打款"
+      ],
+      "history_summary": "2 笔订单 / 累计 1696 元；2 次退款/打款工单；2 个会话",
+      "buyer_nickname": "雷**"
+    },
+    {
+      "customer_id": "C1003",
+      "name": "不**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "油性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-23",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 2,
+      "total_amount": 365.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 2,
+      "ticket_kinds": [
+        "不良反应",
+        "物流"
+      ],
+      "history_summary": "2 笔订单 / 累计 365 元；1 条不良反应登记；2 个会话",
+      "buyer_nickname": "不**"
+    },
+    {
+      "customer_id": "C1004",
+      "name": "韩**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "多次退款"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-12",
+      "total_orders": 2,
+      "total_amount": 328.0,
+      "refund_count": 2,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "2 笔订单 / 累计 328 元；2 次退款/打款工单；2 个会话",
+      "buyer_nickname": "韩**"
+    },
+    {
+      "customer_id": "C1005",
+      "name": "姚b**",
+      "phone": "",
+      "level": "VIP",
+      "skin_type": "未登记",
+      "tags": [
+        "高复购"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-05-18",
+      "total_orders": 3,
+      "total_amount": 3485.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 3,
+      "ticket_kinds": [
+        "线下打款",
+        "补发换货"
+      ],
+      "history_summary": "3 笔订单 / 累计 3485 元；1 次退款/打款工单；3 个会话",
+      "buyer_nickname": "姚b**"
+    },
+    {
+      "customer_id": "C1006",
+      "name": "曹**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-11",
+      "total_orders": 2,
+      "total_amount": 818.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "售后退货",
+        "物流"
+      ],
+      "history_summary": "2 笔订单 / 累计 818 元；1 次退款/打款工单；2 个会话",
+      "buyer_nickname": "曹**"
+    },
+    {
+      "customer_id": "C1007",
+      "name": "爱h**",
+      "phone": "",
+      "level": "黄金会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-13",
+      "total_orders": 2,
+      "total_amount": 1736.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "2 笔订单 / 累计 1736 元；2 个会话",
+      "buyer_nickname": "爱h**"
+    },
+    {
+      "customer_id": "C1008",
+      "name": "高**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "多次退款"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-09",
+      "total_orders": 2,
+      "total_amount": 368.0,
+      "refund_count": 2,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "售后退货",
+        "线下打款"
+      ],
+      "history_summary": "2 笔订单 / 累计 368 元；2 次退款/打款工单；2 个会话",
+      "buyer_nickname": "高**"
+    },
+    {
+      "customer_id": "C1009",
+      "name": "王h**",
+      "phone": "",
+      "level": "黄金会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-10",
+      "total_orders": 2,
+      "total_amount": 1736.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "售后退货",
+        "补发换货"
+      ],
+      "history_summary": "2 笔订单 / 累计 1736 元；1 次退款/打款工单；2 个会话",
+      "buyer_nickname": "王h**"
+    },
+    {
+      "customer_id": "C1010",
+      "name": "魏e**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-04",
+      "last_contact_at": "2026-05-13",
+      "total_orders": 2,
+      "total_amount": 516.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "售后退货",
+        "补发换货"
+      ],
+      "history_summary": "2 笔订单 / 累计 516 元；1 次退款/打款工单；2 个会话",
+      "buyer_nickname": "魏e**"
+    },
+    {
+      "customer_id": "C1011",
+      "name": "易**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-16",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 119.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "1 笔订单 / 累计 119 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "易**"
+    },
+    {
+      "customer_id": "C1012",
+      "name": "程d**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "混合型肌肤,敏感性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-16",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 289.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 289 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "程d**"
+    },
+    {
+      "customer_id": "C1013",
+      "name": "袁**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "敏感性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-16",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 1398.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 1398 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "袁**"
+    },
+    {
+      "customer_id": "C1014",
+      "name": "喵e**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "混合型肌肤,敏感性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-19",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 398.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 398 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "喵e**"
+    },
+    {
+      "customer_id": "C1015",
+      "name": "芝g**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "油性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-19",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 199.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 199 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "芝g**"
+    },
+    {
+      "customer_id": "C1016",
+      "name": "md**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-23",
+      "last_contact_at": "2026-05-11",
+      "total_orders": 1,
+      "total_amount": 159.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 159 元；1 个会话",
+      "buyer_nickname": "md**"
+    },
+    {
+      "customer_id": "C1017",
+      "name": "钟c**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "混合型肌肤,敏感性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-23",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 199.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 199 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "钟c**"
+    },
+    {
+      "customer_id": "C1018",
+      "name": "雾b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-23",
+      "last_contact_at": "2026-05-09",
+      "total_orders": 1,
+      "total_amount": 98.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 98 元；1 个会话",
+      "buyer_nickname": "雾b**"
+    },
+    {
+      "customer_id": "C1019",
+      "name": "苏b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-24",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "苏b**"
+    },
+    {
+      "customer_id": "C1020",
+      "name": "魏h**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "高复购"
+      ],
+      "registered_at": "2026-04-24",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 3,
+      "total_amount": 556.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 3,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "3 笔订单 / 累计 556 元；1 次退款/打款工单；3 个会话",
+      "buyer_nickname": "魏h**"
+    },
+    {
+      "customer_id": "C1021",
+      "name": "方b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "干性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-24",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "方b**"
+    },
+    {
+      "customer_id": "C1022",
+      "name": "李c**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-25",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 1398.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 1398 元；1 个会话",
+      "buyer_nickname": "李c**"
+    },
+    {
+      "customer_id": "C1023",
+      "name": "徐**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 338.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 338 元；1 个会话",
+      "buyer_nickname": "徐**"
+    },
+    {
+      "customer_id": "C1024",
+      "name": "杨c**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 119.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 119 元；1 个会话",
+      "buyer_nickname": "杨c**"
+    },
+    {
+      "customer_id": "C1025",
+      "name": "蒋a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "混合型肌肤,敏感性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-11",
+      "total_orders": 1,
+      "total_amount": 1398.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 1398 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "蒋a**"
+    },
+    {
+      "customer_id": "C1026",
+      "name": "孙a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 149.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 149 元；1 个会话",
+      "buyer_nickname": "孙a**"
+    },
+    {
+      "customer_id": "C1027",
+      "name": "杨d**",
+      "phone": "",
+      "level": "黄金会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 1598.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 1598 元；1 个会话",
+      "buyer_nickname": "杨d**"
+    },
+    {
+      "customer_id": "C1028",
+      "name": "崔**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 98.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 98 元；1 个会话",
+      "buyer_nickname": "崔**"
+    },
+    {
+      "customer_id": "C1029",
+      "name": "胡**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 169.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 169 元；1 个会话",
+      "buyer_nickname": "胡**"
+    },
+    {
+      "customer_id": "C1030",
+      "name": "周h**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-05-15",
+      "total_orders": 2,
+      "total_amount": 576.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "2 笔订单 / 累计 576 元；1 次退款/打款工单；2 个会话",
+      "buyer_nickname": "周h**"
+    },
+    {
+      "customer_id": "C1031",
+      "name": "刘**",
+      "phone": "",
+      "level": "黄金会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-05-09",
+      "total_orders": 2,
+      "total_amount": 1687.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "2 笔订单 / 累计 1687 元；2 个会话",
+      "buyer_nickname": "刘**"
+    },
+    {
+      "customer_id": "C1032",
+      "name": "深**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 129.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 129 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "深**"
+    },
+    {
+      "customer_id": "C1033",
+      "name": "一e**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 699.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 699 元；1 个会话",
+      "buyer_nickname": "一e**"
+    },
+    {
+      "customer_id": "C1034",
+      "name": "邓e**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 259.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 259 元；1 个会话",
+      "buyer_nickname": "邓e**"
+    },
+    {
+      "customer_id": "C1035",
+      "name": "熊g**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 2,
+      "total_amount": 438.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "2 笔订单 / 累计 438 元；2 个会话",
+      "buyer_nickname": "熊g**"
+    },
+    {
+      "customer_id": "C1036",
+      "name": "ma**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-09",
+      "total_orders": 1,
+      "total_amount": 699.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 699 元；1 个会话",
+      "buyer_nickname": "ma**"
+    },
+    {
+      "customer_id": "C1037",
+      "name": "张a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 个会话",
+      "buyer_nickname": "张a**"
+    },
+    {
+      "customer_id": "C1038",
+      "name": "me**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 2,
+      "total_amount": 297.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "2 笔订单 / 累计 297 元；2 个会话",
+      "buyer_nickname": "me**"
+    },
+    {
+      "customer_id": "C1039",
+      "name": "廖**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 699.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 699 元；1 个会话",
+      "buyer_nickname": "廖**"
+    },
+    {
+      "customer_id": "C1040",
+      "name": "王**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "王**"
+    },
+    {
+      "customer_id": "C1041",
+      "name": "孔**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 129.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 129 元；1 个会话",
+      "buyer_nickname": "孔**"
+    },
+    {
+      "customer_id": "C1042",
+      "name": "山c**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-06",
+      "total_orders": 1,
+      "total_amount": 289.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 289 元；1 个会话",
+      "buyer_nickname": "山c**"
+    },
+    {
+      "customer_id": "C1043",
+      "name": "周a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 159.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 159 元；1 个会话",
+      "buyer_nickname": "周a**"
+    },
+    {
+      "customer_id": "C1044",
+      "name": "邵g**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-06",
+      "total_orders": 1,
+      "total_amount": 159.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 159 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "邵g**"
+    },
+    {
+      "customer_id": "C1045",
+      "name": "半a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-09",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 个会话",
+      "buyer_nickname": "半a**"
+    },
+    {
+      "customer_id": "C1046",
+      "name": "吕**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 578.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 578 元；1 个会话",
+      "buyer_nickname": "吕**"
+    },
+    {
+      "customer_id": "C1047",
+      "name": "彭**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 369.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 369 元；1 个会话",
+      "buyer_nickname": "彭**"
+    },
+    {
+      "customer_id": "C1048",
+      "name": "胡b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-05-05",
+      "total_orders": 1,
+      "total_amount": 119.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 119 元；1 个会话",
+      "buyer_nickname": "胡b**"
+    },
+    {
+      "customer_id": "C1049",
+      "name": "邱**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-01",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 个会话",
+      "buyer_nickname": "邱**"
+    },
+    {
+      "customer_id": "C1050",
+      "name": "半**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "敏感性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-05-01",
+      "last_contact_at": "2026-05-09",
+      "total_orders": 1,
+      "total_amount": 289.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 289 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "半**"
+    },
+    {
+      "customer_id": "C1051",
+      "name": "不e**",
+      "phone": "",
+      "level": "黄金会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-01",
+      "last_contact_at": "2026-05-12",
+      "total_orders": 2,
+      "total_amount": 1594.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "2 笔订单 / 累计 1594 元；1 次退款/打款工单；2 个会话",
+      "buyer_nickname": "不e**"
+    },
+    {
+      "customer_id": "C1052",
+      "name": "兔e**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 169.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 169 元；1 个会话",
+      "buyer_nickname": "兔e**"
+    },
+    {
+      "customer_id": "C1053",
+      "name": "贺**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 259.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 259 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "贺**"
+    },
+    {
+      "customer_id": "C1054",
+      "name": "钱**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-06",
+      "total_orders": 1,
+      "total_amount": 169.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 169 元；1 个会话",
+      "buyer_nickname": "钱**"
+    },
+    {
+      "customer_id": "C1055",
+      "name": "赖**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 298.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "1 笔订单 / 累计 298 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "赖**"
+    },
+    {
+      "customer_id": "C1056",
+      "name": "彭g**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-15",
+      "total_orders": 2,
+      "total_amount": 305.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "2 笔订单 / 累计 305 元；1 次退款/打款工单；2 个会话",
+      "buyer_nickname": "彭g**"
+    },
+    {
+      "customer_id": "C1057",
+      "name": "刘e**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-03",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "刘e**"
+    },
+    {
+      "customer_id": "C1058",
+      "name": "兔f**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-03",
+      "last_contact_at": "2026-05-06",
+      "total_orders": 1,
+      "total_amount": 338.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 338 元；1 个会话",
+      "buyer_nickname": "兔f**"
+    },
+    {
+      "customer_id": "C1059",
+      "name": "苏d**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-03",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 228.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 228 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "苏d**"
+    },
+    {
+      "customer_id": "C1060",
+      "name": "邹**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-03",
+      "last_contact_at": "2026-05-11",
+      "total_orders": 1,
+      "total_amount": 289.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 289 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "邹**"
+    },
+    {
+      "customer_id": "C1061",
+      "name": "杨b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-03",
+      "last_contact_at": "2026-05-10",
+      "total_orders": 1,
+      "total_amount": 159.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 159 元；1 个会话",
+      "buyer_nickname": "杨b**"
+    },
+    {
+      "customer_id": "C1062",
+      "name": "李f**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-04",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 256.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 256 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "李f**"
+    },
+    {
+      "customer_id": "C1063",
+      "name": "田g**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-04",
+      "last_contact_at": "2026-05-08",
+      "total_orders": 1,
+      "total_amount": 459.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "补发换货"
+      ],
+      "history_summary": "1 笔订单 / 累计 459 元；1 个会话",
+      "buyer_nickname": "田g**"
+    },
+    {
+      "customer_id": "C1064",
+      "name": "蔡**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-04",
+      "last_contact_at": "2026-05-07",
+      "total_orders": 1,
+      "total_amount": 138.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 138 元；1 个会话",
+      "buyer_nickname": "蔡**"
+    },
+    {
+      "customer_id": "C1065",
+      "name": "邓b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-04",
+      "last_contact_at": "2026-05-17",
+      "total_orders": 1,
+      "total_amount": 259.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "线下打款"
+      ],
+      "history_summary": "1 笔订单 / 累计 259 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "邓b**"
+    },
+    {
+      "customer_id": "C1066",
+      "name": "半d**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "中性肌肤",
+      "tags": [
+        "不良反应史"
+      ],
+      "registered_at": "2026-05-05",
+      "last_contact_at": "2026-05-15",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 0,
+      "adr_count": 1,
+      "session_count": 1,
+      "ticket_kinds": [
+        "不良反应"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 条不良反应登记；1 个会话",
+      "buyer_nickname": "半d**"
+    },
+    {
+      "customer_id": "C1067",
+      "name": "芝h**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-05",
+      "last_contact_at": "2026-05-11",
+      "total_orders": 1,
+      "total_amount": 338.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 338 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "芝h**"
+    },
+    {
+      "customer_id": "C1068",
+      "name": "朱**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-05",
+      "last_contact_at": "2026-05-09",
+      "total_orders": 1,
+      "total_amount": 799.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "物流"
+      ],
+      "history_summary": "1 笔订单 / 累计 799 元；1 个会话",
+      "buyer_nickname": "朱**"
+    },
+    {
+      "customer_id": "C1069",
+      "name": "兔d**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-08",
+      "last_contact_at": "2026-05-11",
+      "total_orders": 1,
+      "total_amount": 159.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 159 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "兔d**"
+    },
+    {
+      "customer_id": "C1070",
+      "name": "卢d**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-08",
+      "last_contact_at": "2026-05-13",
+      "total_orders": 1,
+      "total_amount": 98.0,
+      "refund_count": 1,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [
+        "售后退货"
+      ],
+      "history_summary": "1 笔订单 / 累计 98 元；1 次退款/打款工单；1 个会话",
+      "buyer_nickname": "卢d**"
+    },
+    {
+      "customer_id": "C1071",
+      "name": "秦h**",
+      "phone": "",
+      "level": "普通会员",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-17",
+      "last_contact_at": "2026-04-21",
+      "total_orders": 2,
+      "total_amount": 288.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [],
+      "history_summary": "2 笔订单 / 累计 288 元；2 个会话",
+      "buyer_nickname": "秦h**"
+    },
+    {
+      "customer_id": "C1072",
+      "name": "钟**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-18",
+      "last_contact_at": "2026-04-18",
+      "total_orders": 1,
+      "total_amount": 259.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 259 元；1 个会话",
+      "buyer_nickname": "钟**"
+    },
+    {
+      "customer_id": "C1073",
+      "name": "芝b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-18",
+      "last_contact_at": "2026-04-18",
+      "total_orders": 1,
+      "total_amount": 199.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 199 元；1 个会话",
+      "buyer_nickname": "芝b**"
+    },
+    {
+      "customer_id": "C1074",
+      "name": "卢b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-19",
+      "last_contact_at": "2026-04-19",
+      "total_orders": 1,
+      "total_amount": 298.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 298 元；1 个会话",
+      "buyer_nickname": "卢b**"
+    },
+    {
+      "customer_id": "C1075",
+      "name": "郑f**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-20",
+      "last_contact_at": "2026-04-20",
+      "total_orders": 1,
+      "total_amount": 149.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 149 元；1 个会话",
+      "buyer_nickname": "郑f**"
+    },
+    {
+      "customer_id": "C1076",
+      "name": "郭h**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-20",
+      "last_contact_at": "2026-04-20",
+      "total_orders": 1,
+      "total_amount": 98.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 98 元；1 个会话",
+      "buyer_nickname": "郭h**"
+    },
+    {
+      "customer_id": "C1077",
+      "name": "蒋**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-21",
+      "last_contact_at": "2026-04-21",
+      "total_orders": 1,
+      "total_amount": 289.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 289 元；1 个会话",
+      "buyer_nickname": "蒋**"
+    },
+    {
+      "customer_id": "C1078",
+      "name": "龙d**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-22",
+      "last_contact_at": "2026-04-22",
+      "total_orders": 1,
+      "total_amount": 369.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 369 元；1 个会话",
+      "buyer_nickname": "龙d**"
+    },
+    {
+      "customer_id": "C1079",
+      "name": "不h**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-23",
+      "last_contact_at": "2026-04-23",
+      "total_orders": 1,
+      "total_amount": 159.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 159 元；1 个会话",
+      "buyer_nickname": "不h**"
+    },
+    {
+      "customer_id": "C1080",
+      "name": "深f**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-27",
+      "last_contact_at": "2026-04-27",
+      "total_orders": 1,
+      "total_amount": 228.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 228 元；1 个会话",
+      "buyer_nickname": "深f**"
+    },
+    {
+      "customer_id": "C1081",
+      "name": "顾**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-04-28",
+      "total_orders": 1,
+      "total_amount": 459.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 459 元；1 个会话",
+      "buyer_nickname": "顾**"
+    },
+    {
+      "customer_id": "C1082",
+      "name": "冯**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-04-28",
+      "total_orders": 1,
+      "total_amount": 258.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 258 元；1 个会话",
+      "buyer_nickname": "冯**"
+    },
+    {
+      "customer_id": "C1083",
+      "name": "段**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-28",
+      "last_contact_at": "2026-04-28",
+      "total_orders": 1,
+      "total_amount": 149.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 149 元；1 个会话",
+      "buyer_nickname": "段**"
+    },
+    {
+      "customer_id": "C1084",
+      "name": "一g**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-29",
+      "last_contact_at": "2026-04-29",
+      "total_orders": 1,
+      "total_amount": 118.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 118 元；1 个会话",
+      "buyer_nickname": "一g**"
+    },
+    {
+      "customer_id": "C1085",
+      "name": "喵g**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-04-30",
+      "total_orders": 1,
+      "total_amount": 1398.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 1398 元；1 个会话",
+      "buyer_nickname": "喵g**"
+    },
+    {
+      "customer_id": "C1086",
+      "name": "萧g**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-04-30",
+      "last_contact_at": "2026-04-30",
+      "total_orders": 1,
+      "total_amount": 119.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 119 元；1 个会话",
+      "buyer_nickname": "萧g**"
+    },
+    {
+      "customer_id": "C1087",
+      "name": "草**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-01",
+      "last_contact_at": "2026-05-01",
+      "total_orders": 1,
+      "total_amount": 1398.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 1398 元；1 个会话",
+      "buyer_nickname": "草**"
+    },
+    {
+      "customer_id": "C1088",
+      "name": "陆**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-01",
+      "last_contact_at": "2026-05-01",
+      "total_orders": 1,
+      "total_amount": 398.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 398 元；1 个会话",
+      "buyer_nickname": "陆**"
+    },
+    {
+      "customer_id": "C1089",
+      "name": "雾c**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-01",
+      "last_contact_at": "2026-05-01",
+      "total_orders": 1,
+      "total_amount": 159.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 159 元；1 个会话",
+      "buyer_nickname": "雾c**"
+    },
+    {
+      "customer_id": "C1090",
+      "name": "冯e**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-02",
+      "total_orders": 1,
+      "total_amount": 196.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 196 元；1 个会话",
+      "buyer_nickname": "冯e**"
+    },
+    {
+      "customer_id": "C1091",
+      "name": "赵a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-02",
+      "last_contact_at": "2026-05-02",
+      "total_orders": 1,
+      "total_amount": 699.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 699 元；1 个会话",
+      "buyer_nickname": "赵a**"
+    },
+    {
+      "customer_id": "C1092",
+      "name": "杜a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-04",
+      "last_contact_at": "2026-05-04",
+      "total_orders": 1,
+      "total_amount": 149.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 149 元；1 个会话",
+      "buyer_nickname": "杜a**"
+    },
+    {
+      "customer_id": "C1093",
+      "name": "侯e**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "2026-05-06",
+      "last_contact_at": "2026-05-06",
+      "total_orders": 1,
+      "total_amount": 256.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [],
+      "history_summary": "1 笔订单 / 累计 256 元；1 个会话",
+      "buyer_nickname": "侯e**"
+    },
+    {
+      "customer_id": "C1094",
+      "name": "冯h**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "冯h**"
+    },
+    {
+      "customer_id": "C1095",
+      "name": "孙**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "孙**"
+    },
+    {
+      "customer_id": "C1096",
+      "name": "梁**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "梁**"
+    },
+    {
+      "customer_id": "C1097",
+      "name": "夏**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "夏**"
+    },
+    {
+      "customer_id": "C1098",
+      "name": "薛**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "薛**"
+    },
+    {
+      "customer_id": "C1099",
+      "name": "桃b**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "桃b**"
+    },
+    {
+      "customer_id": "C1100",
+      "name": "罗g**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "罗g**"
+    },
+    {
+      "customer_id": "C1101",
+      "name": "邵**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 2,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "邵**"
+    },
+    {
+      "customer_id": "C1102",
+      "name": "毛**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "毛**"
+    },
+    {
+      "customer_id": "C1103",
+      "name": "戴d**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "戴d**"
+    },
+    {
+      "customer_id": "C1104",
+      "name": "黎**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "黎**"
+    },
+    {
+      "customer_id": "C1105",
+      "name": "唐**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "唐**"
+    },
+    {
+      "customer_id": "C1106",
+      "name": "林**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "林**"
+    },
+    {
+      "customer_id": "C1107",
+      "name": "周**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "周**"
+    },
+    {
+      "customer_id": "C1108",
+      "name": "方**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "方**"
+    },
+    {
+      "customer_id": "C1109",
+      "name": "姜**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "姜**"
+    },
+    {
+      "customer_id": "C1110",
+      "name": "熊a**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "熊a**"
+    },
+    {
+      "customer_id": "C1111",
+      "name": "万**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "万**"
+    },
+    {
+      "customer_id": "C1112",
+      "name": "爱**",
+      "phone": "",
+      "level": "新客",
+      "skin_type": "未登记",
+      "tags": [
+        "常规咨询"
+      ],
+      "registered_at": "",
+      "last_contact_at": "",
+      "total_orders": 0,
+      "total_amount": 0.0,
+      "refund_count": 0,
+      "adr_count": 0,
+      "session_count": 1,
+      "ticket_kinds": [],
+      "history_summary": "仅有咨询记录，无售后工单。",
+      "buyer_nickname": "爱**"
+    }
+  ]
+}
